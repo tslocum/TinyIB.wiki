@@ -7,3 +7,5 @@ h1. Who Uses TinyIB
 * http://noch.22web.net/
 
 * http://vjope.aa.am
+
+* http://2chan.6te.net/
