@@ -9,3 +9,5 @@ h1. Who Uses TinyIB
 * http://vjope.aa.am
 
 * http://2chan.6te.net/
+
+* http://silverjay.elementfx.com
