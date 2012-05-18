@@ -1,4 +1,4 @@
-h1. Who Uses TinyIB <!--***Add your site to the bottom of the list***-->
+h1. Who Uses TinyIB
 
 * "http://5channel.net":http://5channel.net - Russian chan about art
 
