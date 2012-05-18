@@ -1,7 +1,7 @@
 h1. Who Uses TinyIB <!--***Add your site to the bottom of the list***-->
 
-* 5channel.net - russian chan about art.
+* "http://5channel.net":http://5channel.net - Russian chan about art
 
-* http://vjope.aa.am
+* "http://vjope.aa.am":http://vjope.aa.am
 
-* http://2chan.6te.net/
+* "http://2chan.6te.net":http://2chan.6te.net
