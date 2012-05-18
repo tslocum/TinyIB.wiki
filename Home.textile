@@ -1,13 +1,7 @@
-h1. Who Uses TinyIB
-
-* 128chan
+h1. Who Uses TinyIB <!--***Add your site to the bottom of the list***-->
 
 * 5channel.net - russian chan about art.
-
-* http://noch.22web.net/
 
 * http://vjope.aa.am
 
 * http://2chan.6te.net/
-
-* http://silverjay.elementfx.com
