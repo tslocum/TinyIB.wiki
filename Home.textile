@@ -7,3 +7,5 @@ h3. TinyIB installations:
 * "http://vjope.aa.am":http://vjope.aa.am
 
 * "http://2chan.6te.net":http://2chan.6te.net
+
+* Edit this page to add another URL.
