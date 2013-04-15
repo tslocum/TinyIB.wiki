@@ -6,4 +6,4 @@ h3. TinyIB installations:
 
 * "http://1chan.us":http://1chan.us
 
-* Edit this page to add another URL.
+* Are you using TinyIB?  Edit this page to add your URL.
