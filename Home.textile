@@ -8,6 +8,8 @@ h3. TinyIB installations:
 
 * "http://not99chan.org":http://not99chan.org
 
+* "http://zerochan.us":http://zerochan.us
+
 * -"http://5channel.net":http://5channel.net - Russian chan about art- _rip in peace_
 
 
