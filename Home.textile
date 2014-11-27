@@ -4,13 +4,13 @@ h3. TinyIB installations:
 
 * "http://1chan.us":http://1chan.us
 
-* "http://98chan.org":http://98chan.org
-
 * "http://not99chan.org":http://not99chan.org
 
 * "http://zerochan.us":http://zerochan.us
 
 * -"http://5channel.net":http://5channel.net - Russian chan about art- _rip in peace_
+
+* -"http://98chan.org":http://98chan.org- _rip in peace_
 
 
 * Are you using TinyIB?  Edit this page to add your URL.
