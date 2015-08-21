@@ -4,13 +4,17 @@ To finish upgrading your board, execute the following on your MySQL database, ba
 
 ## 16 Oct 2014
 ```
-ALTER TABLE `board_posts` ADD  `stickied` TINYINT( 1 ) NOT NULL DEFAULT  '0',
-ADD  `moderated` TINYINT( 1 ) NOT NULL DEFAULT  '1';
-ALTER TABLE `board_posts` ADD INDEX (  `stickied` );
-ALTER TABLE `board_posts` ADD INDEX (  `moderated` );
+ALTER TABLE `board_posts` ADD `moderated` TINYINT( 1 ) NOT NULL DEFAULT '1';
+ALTER TABLE `board_posts` ADD INDEX (`moderated`);
 ```
 
 ## 7th Aug 2015
 ```
 ALTER TABLE `board_posts` CHANGE `file` `file` TEXT;
+```
+
+## 21 Aug 2015
+```
+ALTER TABLE `board_posts` ADD `stickied` TINYINT( 1 ) NOT NULL DEFAULT '0',
+ALTER TABLE `board_posts` ADD INDEX (`stickied`);
 ```
