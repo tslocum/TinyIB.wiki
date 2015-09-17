@@ -1,4 +1,4 @@
-To finish upgrading your board, execute the following on your MySQL database, based on how outdated your TinyIB installation was.
+To finish upgrading your board, execute the following on your MySQL database.  Start from the top, skipping any inapplicable updates based on how outdated your TinyIB installation was.
 
 **Note:** Your posts table will most likely be named something other than `board_posts`! Replace the example table names with their actual names before executing.
 
