@@ -8,13 +8,13 @@ h3. TinyIB installations:
 * "http://zerochan.us":http://zerochan.us
 * "http://chillchan.ga":http://chillchan.ga
 * "http://lchan.ga":http://lchan.ga
-* "https://freech.net":https://freech.net
 * "http://wertyo.com":http://www.wertyo.com
 * "http://www.ticklechan.biz":http://www.ticklechan.biz
 
 
 * -"http://5channel.net":http://5channel.net - Russian chan about art- _rip in peace_
 * -"http://98chan.org":http://98chan.org- _rip in peace_
+* -"https://freech.net":https://freech.net- _changed software_
 
 
 * Are you using TinyIB?  Edit this page to add your URL.
