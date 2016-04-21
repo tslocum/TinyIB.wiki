@@ -13,6 +13,6 @@ h3. TinyIB installations:
 * -"http://5channel.net":http://5channel.net - Russian chan about art- _rip in peace_
 * -"http://98chan.org":http://98chan.org- _rip in peace_
 * -"https://freech.net":https://freech.net- _changed software_
-* -"http://chillchan.ga":http://chillchan.ga-  (now continued on coolchan)
+* -"http://chillchan.ga":http://chillchan.ga-  
 
 * Are you using TinyIB?  Edit this page to add your URL.
