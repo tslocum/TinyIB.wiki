@@ -2,17 +2,19 @@
 
 h3. TinyIB installations:
 
-* "http://buylimiteds.com":http://buylimiteds.com
 * "http://1chan.us":http://1chan.us
 * "http://not99chan.org":http://not99chan.org
-* "http://zerochan.us":http://zerochan.us
-* "http://lchan.ga":http://lchan.ga
-* "http://wertyo.com":http://www.wertyo.com
-* "http://www.ticklechan.biz":http://www.ticklechan.biz
+* "http://wertyo.com":http://wertyo.com
+* "http://ticklechan.biz":http://ticklechan.biz
+* "http://buylimiteds.com":http://buylimiteds.com
 
-* -"http://5channel.net":http://5channel.net - Russian chan about art- _rip in peace_
-* -"http://98chan.org":http://98chan.org- _rip in peace_
-* -"https://freech.net":https://freech.net- _changed software_
-* -"http://chillchan.ga":http://chillchan.ga-  
+Are you using TinyIB?  Edit this page to add your URL.
 
-* Are you using TinyIB?  Edit this page to add your URL.
+***
+
+* "http://5channel.net":http://5channel.net - _rip in peace_
+* "http://98chan.org":http://98chan.org - _rip in peace_
+* "http://lchan.ga":http://lchan.ga - _rip in peace_
+* "http://chillchan.ga":http://chillchan.ga - _rip in peace_
+* "http://zerochan.us":http://zerochan.us - _rip in peace_
+* "https://freech.net":https://freech.net - _changed software_
