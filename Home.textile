@@ -6,7 +6,7 @@ h3. TinyIB installations:
 * "http://not99chan.org":http://not99chan.org
 * "http://wertyo.com":http://wertyo.com
 * "http://ticklechan.biz":http://ticklechan.biz
-* "http://buylimiteds.com":http://buylimiteds.com
+* "http://memegolia.com":http://memegolia.com
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 
 Are you using TinyIB?  Edit this page to add your URL.
