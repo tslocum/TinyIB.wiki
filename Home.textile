@@ -10,7 +10,7 @@ h3. TinyIB installations:
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 * "http://negativeonechan.site88.net/home.html":http://negativeonechan.site88.net/home.html/
 * "http://degenb.com":http://degenb.com
-* "http://donateresonancerp.x10host.com/" -- Not 4chan
+* "http://donateresonancerp.x10host.com/":http://donateresonancerp.x10host.com/ -- Not 4chan
 
 Are you using TinyIB?  Edit this page to add your URL.
 
