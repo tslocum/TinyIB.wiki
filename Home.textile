@@ -1,6 +1,8 @@
 <!--***Please add your site to the bottom of the list***-->
 
 h3. TinyIB installations:
+* "http://funchan.ml":http://funchan.ml
+
 * "http://not4chan.ca":http://not4chan.ca -- Not 4chan
 * "http://1chan.us":http://1chan.us
 * "http://not99chan.org":http://not99chan.org
