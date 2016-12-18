@@ -1,15 +1,10 @@
 <!--***Please add your site to the bottom of the list***-->
 
 h3. TinyIB installations:
-* "http://funchan.ml":http://funchan.ml
-* "http://not4chan.ca":http://not4chan.ca -- Not 4chan
 * "http://1chan.us":http://1chan.us
 * "http://not99chan.org":http://not99chan.org
 * "http://ticklechan.biz":http://ticklechan.biz
-* "http://memegolia.com":http://memegolia.com
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
-* "http://negativeonechan.site88.net/home.html":http://negativeonechan.site88.net/home.html/
-* "http://degenb.com":http://degenb.com
 * "http://qabna.com":http://qabna.com
 
 
@@ -24,3 +19,8 @@ Are you using TinyIB?  Edit this page to add your URL.
 * "http://zerochan.us":http://zerochan.us - _rip in peace_
 * "https://freech.net":https://freech.net - _changed software_
 * "http://wertyo.com":wertyo.com - _rip in peace_
+* "http://not4chan.ca":http://not4chan.ca - _rip in peace_
+* "http://memegolia.com":http://memegolia.com - _rip in peace_
+* "http://degenb.com":http://degenb.com - _rip in peace_
+* "http://funchan.ml":http://funchan.ml - _rip in peace_
+* "http://negativeonechan.site88.net/home.html":http://negativeonechan.site88.net/home.html/ - _rip in peace_
