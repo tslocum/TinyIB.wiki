@@ -17,7 +17,6 @@ Are you using TinyIB?  Edit this page to add your URL.
 * "http://lchan.ga":http://lchan.ga - _rip in peace_
 * "http://chillchan.ga":http://chillchan.ga - _rip in peace_
 * "http://zerochan.us":http://zerochan.us - _rip in peace_
-* "https://freech.net":https://freech.net - _changed software_
 * "http://wertyo.com":wertyo.com - _rip in peace_
 * "http://not4chan.ca":http://not4chan.ca - _rip in peace_
 * "http://memegolia.com":http://memegolia.com - _rip in peace_
