@@ -6,6 +6,7 @@ h3. TinyIB installations:
 * "http://ticklechan.biz":http://ticklechan.biz
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 * "http://qabna.com":http://qabna.com
+* "http://eggchan.org":http://eggchan.org
 
 
 Are you using TinyIB?  Edit this page to add your URL.
