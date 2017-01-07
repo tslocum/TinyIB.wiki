@@ -7,7 +7,7 @@ h3. TinyIB installations:
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 * "http://qabna.com":http://qabna.com
 * "http://eggchan.org":http://eggchan.org
-
+* "http://degenb.com":http://degenb.com
 
 Are you using TinyIB?  Edit this page to add your URL.
 
@@ -21,6 +21,5 @@ Are you using TinyIB?  Edit this page to add your URL.
 * "http://wertyo.com":wertyo.com - _rip in peace_
 * "http://not4chan.ca":http://not4chan.ca - _rip in peace_
 * "http://memegolia.com":http://memegolia.com - _rip in peace_
-* "http://degenb.com":http://degenb.com - _rip in peace_
 * "http://funchan.ml":http://funchan.ml - _rip in peace_
 * "http://negativeonechan.site88.net/home.html":http://negativeonechan.site88.net/home.html/ - _rip in peace_
