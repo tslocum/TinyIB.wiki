@@ -9,6 +9,7 @@ h3. TinyIB installations:
 * "http://qabna.com":http://qabna.com
 * "http://eggchan.org":http://eggchan.org
 * "http://degenb.com":http://degenb.com
+* "http://2g1.org":http://2g1.org
 
 Are you using TinyIB?  Edit this page to add your URL.
 
