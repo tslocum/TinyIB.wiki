@@ -5,7 +5,6 @@ h3. TinyIB installations:
 * "http://2g1.org":http://2g1.org
 * "https://pringles.org":https://pringles.org
 * "http://1chan.us":http://1chan.us
-* "http://not99chan.org":http://not99chan.org
 * "http://ticklechan.biz":http://ticklechan.biz
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 * "http://qabna.com":http://qabna.com
@@ -15,6 +14,7 @@ Are you using TinyIB?  Edit this page to add your URL.
 
 ***
 
+* "http://not99chan.org":http://not99chan.org
 * "http://5channel.net":http://5channel.net - _rip in peace_
 * "http://98chan.org":http://98chan.org - _rip in peace_
 * "http://lchan.ga":http://lchan.ga - _rip in peace_
