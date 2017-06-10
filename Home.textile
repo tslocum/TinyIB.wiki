@@ -2,15 +2,16 @@
 
 h3. TinyIB installations:
 
+* "http://85ch.net":http://85ch.net
 * "http://funchan.net":http://funchan.net
-* "http://2g1.org":http://2g1.orgx
 * "http://1chan.us":http://1chan.us
-* "http://ticklechan.biz":http://ticklechan.biz
 * "http://grillchan.t28.net/":http://grillchan.t28.net/
 Are you using TinyIB?  Edit this page to add your URL.
 
 ***
 
+
+* "http://ticklechan.biz":http://ticklechan.biz
 * "http://not99chan.org":http://not99chan.org
 * "http://5channel.net":http://5channel.net - _rip in peace_
 * "http://98chan.org":http://98chan.org - _rip in peace_
