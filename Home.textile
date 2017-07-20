@@ -6,6 +6,7 @@ h3. TinyIB installations:
 * "http://1chan.us":http://1chan.us
 * "http://grillchan.t28.net":http://grillchan.t28.net
 * "http://ticklechan.biz":http://ticklechan.biz
+* "http://memersunite.org/":http://memersunite.org/
 
 Are you using TinyIB?  Edit this page to add your URL.
 
