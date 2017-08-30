@@ -4,7 +4,6 @@ h3. TinyIB installations:
 * "https://85ch.net":http://85ch.net
 * "http://1chan.us":http://1chan.us
 * "http://ticklechan.biz":http://ticklechan.biz
-* "http://memersunite.org/":http://memersunite.org/
 
 Are you using TinyIB?  Edit this page to add your URL.
 
@@ -25,3 +24,4 @@ Are you using TinyIB?  Edit this page to add your URL.
 * "http://negativeonechan.site88.net/home.html":http://negativeonechan.site88.net/home.html/ - _rip in peace_
 * "http://funchan.net":http://funchan.net - _rip in peace_
 * "http://grillchan.t28.net":http://grillchan.t28.net - _rip in peace_
+* "http://memersunite.org/":http://memersunite.org/ - _rip in peace_
