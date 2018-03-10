@@ -5,6 +5,7 @@ h3. TinyIB installations:
 * "http://ticklechan.biz":http://ticklechan.biz
 * "http://www.MMXchan.org":http://www.MMXchan.org/
 * "https://www.uberchan.org":https://www.uberchan.org
+* "https://chan.romtypo.com":https://chan.romtypo.com
 
 Are you using TinyIB?  Edit this page to add your URL.
 
