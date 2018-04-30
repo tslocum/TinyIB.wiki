@@ -5,13 +5,12 @@ h3. TinyIB installations:
 * "http://ticklechan.biz":http://ticklechan.biz
 * "http://www.MMXchan.org":http://www.MMXchan.org/
 * "https://www.uberchan.org":https://www.uberchan.org
-* "https://chan.romtypo.com":https://chan.romtypo.com
 
 Are you using TinyIB?  Edit this page to add your URL.
 
 ***
 
-
+* "https://chan.romtypo.com":https://chan.romtypo.com _rip in peace_
 * "http://not99chan.org":http://not99chan.org - _rip in peace_
 * "http://5channel.net":http://5channel.net - _rip in peace_
 * "http://98chan.org":http://98chan.org - _rip in peace_
