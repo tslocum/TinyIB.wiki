@@ -1,11 +1,11 @@
 <!--***Please add your site to the bottom of the list***-->
 
 h3. TinyIB installations:
+* "https://www.chingchong.info":https://www.chingchong.info/
 * "http://1chan.us":http://1chan.us
 * "http://ticklechan.biz":http://ticklechan.biz
 * "http://www.MMXchan.org":http://www.MMXchan.org/
 * "https://www.uberchan.org":https://www.uberchan.org
-* "https://www.chingchong.info":https://www.chingchong.info/
 
 Are you using TinyIB?  Edit this page to add your URL.
 
